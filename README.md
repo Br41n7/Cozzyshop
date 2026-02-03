@@ -1,2 +1,2 @@
-#cozzyshop 
+# cozzyshop 
 art gallery shop
