@@ -13,7 +13,7 @@ export interface ArtPiece {
   artistId: string;
   artistName: string;
   price: number;
-  category: 'Painting' | 'Sculpture' | 'Digital' | 'Photography';
+  category: 'Painting' | 'Sculpture' | 'Digital' | 'Photography' | 'Cloth Art' | 'Wall Art';
   style: string;
   description: string;
   imageUrl: string;

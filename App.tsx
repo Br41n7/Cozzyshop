@@ -145,7 +145,7 @@ const App: React.FC = () => {
                         onChange={(e) => setActiveCategory(e.target.value)}
                         className="bg-transparent text-[10px] uppercase tracking-widest font-bold border-b-2 border-stone-200 pb-1 outline-none focus:border-amber-900 cursor-pointer"
                       >
-                        {['All', 'Painting', 'Sculpture', 'Digital', 'Photography'].map(c => <option key={c} value={c}>{c} Categories</option>)}
+                        {['All', 'Painting', 'Sculpture', 'Digital', 'Photography', 'Cloth Art', 'Wall Art'].map(c => <option key={c} value={c}>{c} Categories</option>)}
                       </select>
 
                       <select 
