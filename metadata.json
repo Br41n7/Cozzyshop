@@ -1,0 +1,8 @@
+
+{
+  "name": "CozzyShop Arts",
+  "description": "A warm and inviting art gallery boutique showcasing curated masterpieces with a cozy, boutique shopping experience.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
